@@ -1,0 +1,3 @@
+[submodule "datasets/dataset-application-tracker"]
+	path = datasets/dataset-application-tracker
+	url = https://github.com/isselab/dataset-application-tracker.git
